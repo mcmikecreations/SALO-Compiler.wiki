@@ -9,3 +9,8 @@ SALO-Compiler Folder structure:
 * Salo Core - the main dll used during compilation. Includes a _translator_, a _preprocessor_, a _parser_, an _optimizer_, an _Abstract Syntax Tree generator_ and an _assembler_ (the bodger part).
 * Resources - a few files used for settings and translation.
 * Projects - a folder with the common library and sample projects with tests.
+
+To find more about how to use the Salo language, refer to these pages:
+- [Function structure](https://github.com/mcmikecreations/SALO-Compiler/wiki/Function-structure)
+- [Accepted function and variable names]()
+- [Data Types]()
