@@ -12,8 +12,7 @@ So far you should have something like:
 Now we need to specify input parameters, that will be given to this function, a return type and a set of tasks to perform.
 To specify input parameters, add a keyword **takes** to the function declaration. The compiler knows, where a block of data ends, if you put **ends** keyword there. Now we need to specify input parameters, that will be used by our function. To find out about data types, refer to the **"Data Types"** page, that can be accessed from **"Home"**. To mark the fact, that you don't want any parameters for a function, you can use **"void"** as parameter type and nothing as parameter name.
 
-A parameter declaration is done in the form of a **data type**, followed by a **parameter name** and then by a **";"**. 
-> As of 1 April 2019 the separator symbol is still "₴" instead of ";".
+A parameter declaration is done in the form of a **data type**, followed by a **parameter name** and then by a **";"**.
 
 So far, you should have something like:
 
